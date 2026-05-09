@@ -53,6 +53,7 @@ How I used it:
 - Styling the UI with the deVere navy/teal colour scheme
 - Debugging issues like duplicate product submissions and image path errors
 - Fixing TypeScript errors related to the store and computed signals
+- Helping with Store when I reached a pleateu
 
 I also used ChatGPT to help me structure how to prompt efficiently and effectively on Claude when I struggled to articulate reasonably what my query was.
 
